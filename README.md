@@ -66,6 +66,6 @@ campaign, the city online, two crews) are in the idea file.
 
 ## Credits and licence
 
-Made by Drew, Kaden and Ken VanDine, the LinuxGroove team. The code is MIT
-(see [LICENSE](LICENSE)); the art, fonts and software it builds on are
+Made by Drew, Kaden and Ken VanDine, the LinuxGroove team. The code is free software
+under the GNU General Public License, version 3 or later (see [LICENSE](LICENSE)). Commits made before 2026-11-30 were published under the MIT license, and copies of them stay under it. The art, fonts and software it builds on are
 listed in [CREDITS.md](CREDITS.md).

@@ -28,7 +28,7 @@ icon: snap/gui/silver-tongue.svg
 grade: stable
 confinement: strict
 compression: lzo
-license: MIT AND CC0-1.0 AND Apache-2.0 AND OFL-1.1
+license: GPL-3.0-or-later AND MIT AND CC0-1.0 AND Apache-2.0 AND OFL-1.1
 website: https://github.com/LinuxGroove/silver-tongue
 source-code: https://github.com/LinuxGroove/silver-tongue
 issues: https://github.com/LinuxGroove/silver-tongue/issues

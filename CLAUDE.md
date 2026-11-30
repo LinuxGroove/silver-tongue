@@ -112,6 +112,10 @@ Run the script check and the tests before every commit. The tests start `tools/f
 - Controller first: everything works with a pad, and the mouse and keyboard always work too.
 - Player-facing text is plain and short, in the game's words (the crew, the job, the door, Marcus, reception, Halberd).
 
+## License
+
+GPL-3.0-or-later, switched from MIT on 2026-11-30 before any release. Files carry no per-file header; `LICENSE` covers them. Vendored and third-party code and assets keep their own licenses and notices. Keep `LICENSE`, `CREDITS.md`, the About page and the snap's `license:` in step.
+
 ## Releases
 
 Pushing to `main` builds the snap and publishes it to the `edge` channel; a GitHub release publishes to `candidate`. The **Windows and macOS** workflow (`desktop.yml`) exports both from Linux. CI injects the server key from the `GAME_SERVER_KEY` secret, so never commit the real key; `SERVER_KEY` stays `defaultkey` in git.

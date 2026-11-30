@@ -2,6 +2,10 @@
 
 Made by Drew, Kaden and Ken VanDine, the LinuxGroove team.
 
+## License
+
+The game's own code is free software under the GNU General Public License, version 3 or later (see `LICENSE`). Everything below keeps its own license, listed here and beside the files. Commits made before 2026-11-30 were published under the MIT license, and copies of them stay under it.
+
 ## Art
 
 - The Hotel Meridian's walls, windows, doors and street are built from
@@ -46,7 +50,7 @@ Made by Drew, Kaden and Ken VanDine, the LinuxGroove team.
   (MIT); the freesound.org sounds kept are CC0.
 - [Nakama Godot client](https://github.com/heroiclabs/nakama-godot),
   Apache-2.0, vendored in `addons/com.heroiclabs.nakama` (see `VENDORED.md`).
-- The shared LinuxGroove add-on in `addons/linuxgroove`, MIT.
+- The shared LinuxGroove add-on in `addons/linuxgroove`, under the same license as the game (GPL-3.0-or-later).
 - [Lemonade Server](https://lemonade-server.ai) by AMD and contributors,
   Apache-2.0: the snap bundles its embeddable release, and the game starts
   it privately on localhost. It serves the guard's hearing
